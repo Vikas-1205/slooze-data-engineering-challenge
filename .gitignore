@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Data (Optional - usually we don't commit large datasets)
+# data/raw_products.json
+# data/cleaned_products.csv
+# For this assignment, I'll allow data to be committed so you can see results, 
+# but ignoring the folder itself if it gets too big is good practice.
+# /data/ 

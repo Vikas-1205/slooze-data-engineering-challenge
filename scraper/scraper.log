@@ -1,0 +1,78 @@
+2026-01-15 22:20:11,431 - INFO - Starting IndiaMART Scraper...
+2026-01-15 22:20:18,233 - INFO - Navigating to https://dir.indiamart.com/search.mp?ss=solar+panels
+2026-01-15 22:20:25,398 - INFO - Scraping Page 1...
+2026-01-15 22:20:28,581 - INFO - Found 20 cards on this page.
+2026-01-15 22:20:29,146 - INFO - Total products collected: 20
+2026-01-15 22:20:29,148 - ERROR - Pagination error: Locator.is_visible: Unexpected token "=" while parsing css selector ".showMoreBtn, a.nxt, text='Next Page'". Did you mean to CSS.escape it?
+Call log:
+    - checking visibility of .showMoreBtn, a.nxt, text='Next Page' >> nth=0
+
+2026-01-15 22:20:29,149 - INFO - Scraping completed. 20 items saved to ../data/raw_products.json
+2026-01-15 22:46:56,385 - INFO - Starting IndiaMART Scraper...
+2026-01-15 22:46:59,533 - INFO - Navigating to https://dir.indiamart.com/search.mp?ss=solar+panels
+2026-01-15 22:47:04,937 - INFO - Scraping Page 1...
+2026-01-15 22:47:07,520 - INFO - Found 20 cards on this page.
+2026-01-15 22:47:07,994 - INFO - Total products collected: 20
+2026-01-15 22:47:08,003 - INFO - Clicking Next/Show More...
+2026-01-15 22:47:08,072 - INFO - Scraping Page 2...
+2026-01-15 22:47:10,642 - INFO - Found 20 cards on this page.
+2026-01-15 22:47:11,031 - INFO - Total products collected: 40
+2026-01-15 22:47:11,036 - INFO - Clicking Next/Show More...
+2026-01-15 22:47:41,085 - ERROR - Pagination error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(".showMoreBtn").or_(locator("a.nxt")).or_(get_by_text("Next Page")).first
+    - locator resolved to <button class="showMoreBtn">Show more results</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div id="loginform" class="log16_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+  - retrying click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div id="im-pop_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+  - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="loginform" class="log16_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    14 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="loginform" class="log16_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+       - waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="im-pop_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+       - waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="loginform" class="log16_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+       - waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="loginform" class="log16_s">…</div> from <header class="headercntrl Hd_pr nWhdr2">…</header> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+
+2026-01-15 22:47:41,088 - INFO - Scraping completed. 40 items saved to ../data/raw_products.json
